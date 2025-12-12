@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Logo image styling - optimized for transparent PNG */
+.logo-image {
+  /* Ensure proper rendering of transparent logo */
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  /* Ensure background stays transparent */
+  background: transparent;
+  /* Smooth scaling */
+  will-change: transform;
+}

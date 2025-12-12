@@ -1,0 +1,12 @@
+/.cursor
+/LOGO_PROCESSING_INSTRUCTIONS.md
+/node_modules
+/dist
+/build
+/coverage
+/.temp
+/.cache
+/.vscode
+
+# Snyk Security Extension - AI Rules (auto-generated)
+.cursor/rules/snyk_rules.mdc

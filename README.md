@@ -1,2 +1,2 @@
-# SAIL UI Placeholder
-Full production code will be added later.
+# SAIL UI 
+backend code is in sail-backend repository.
